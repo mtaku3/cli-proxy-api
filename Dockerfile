@@ -2,7 +2,7 @@
 # The build stages mirror upstream's own Dockerfile.
 
 # renovate: datasource=github-releases depName=router-for-me/CLIProxyAPI
-ARG CLIPROXYAPI_VERSION=v8.1.22
+ARG CLIPROXYAPI_VERSION=v8.1.23
 
 FROM golang:1.27-bookworm AS builder
 
